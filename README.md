@@ -61,8 +61,7 @@ I expanded the analysis even more with this additional data by seeing how many p
 
 #### Part 3: OpenAI's announcement of partnerships
 
-To see how many of the 120 partnerships OpenAI announced on its own website, I used the Listed On column, which recorded where each announcement was published. In the notebook, I once again concatenated Sheet1 with the approved Edge Cases, this time keeping every column so that the Listed On column would be included. Made a Yes/No column showing whether the partnership was announced by OpenAI ("No" means it was listed on an external site that was not openai.com). Finally, I counted the Yes or No values and plotted them as a bar chart. 
-
+To see how many of the 120 partnerships OpenAI announced on its own website, I used the Listed On column, which recorded where each announcement was published. In the notebook, I once again concatenated Sheet1 with the approved Edge Cases, this time keeping every column so that the Listed On column would be included. I then split the table in two by filtering the Listed On column based on whether the row had "External source (not on openai.com" in regards to the announcement of the partnership. Those listed as an external source went into the No group, and those that did have an openai.com announcement went into the Yes group. I then made a bar chart based on the size of the Yes and No groups. 
 
 ## Outputs
 
